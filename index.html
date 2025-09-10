@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Globe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Weather FORECAST</h1>
+
+  <!-- 3D Globe container -->
+  <div id="globe"></div>
+
+  <!-- Controls -->
+  <div class="panel">
+    <div class="panel-inputs">
+      <label>
+        Country or Continent:
+        <input type="text" id="location" placeholder="e.g. Nigeria or Africa">
+      </label>
+      <label>Date: <input type="date" id="date"></label>
+    </div>
+    <button id="getWeather">Get Weather</button>
+  </div>
+
+  <!-- Weather cards -->
+  <div class="cards">
+    <div class="card" id="current">
+      <h3>Current Weather</h3>
+      <div class="card-content"></div>
+    </div>
+    <div class="card" id="yesterday">
+      <h3>Yesterday</h3>
+      <div class="card-content"></div>
+    </div>
+    <div class="card" id="selected">
+      <h3>Selected Date</h3>
+      <div class="card-content"></div>
+    </div>
+  </div>
+
+  <!-- scripts -->
+  <script src="https://unpkg.com/three"></script>
+  <script src="https://unpkg.com/globe.gl"></script>
+  <script src="script.js"></script>
+</body>
+</html>
